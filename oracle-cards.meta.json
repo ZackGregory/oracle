@@ -1,10 +1,10 @@
 {
-  "scryfall_updated_at": "2026-12-15T10:01:59.565+00:00",
-  "scryfall_source": "https://data.scryfall.io/oracle-cards/oracle-cards-20261215100159.jsonl.gz",
-  "fetched_at": "2026-12-15T10:17:55Z",
+  "scryfall_updated_at": "2026-12-16T01:47:10.967+00:00",
+  "scryfall_source": "https://data.scryfall.io/oracle-cards/oracle-cards-20261216014710.jsonl.gz",
+  "fetched_at": "2026-12-16T06:06:04Z",
   "card_count": 39415,
   "asset": "oracle-cards.jsonl.gz",
-  "bytes": 25778305,
+  "bytes": 25778302,
   "download_url": "https://github.com/ZackGregory/oracle/releases/download/oracle-cards/oracle-cards.jsonl.gz",
-  "sha256": "dff657aa29668163995fff686644844f1ab894bd92d6adedb79f65b099e9acc3"
+  "sha256": "6402df3e2320bed917dcdeb45a6ba5237fad43bda95f83ad4d88d7099a199a5c"
 }
